@@ -1,3 +1,7 @@
+## 20.08.2024
+
+* Use Wiki in `ironcore` project for architecture call minutes
+
 ##  13.08.2024 
 
 * Central tests aka end to end tests
