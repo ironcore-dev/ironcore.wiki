@@ -1,6 +1,8 @@
-## 20.08.2024
+## 27.08.2024
 
 * Use Wiki in `ironcore` project for architecture call minutes
+* Stable `ironcore` component versions (ongoing)
+  - How can OCM (Open Component Model) help us build and deliver the `ironcore` components
 
 ##  13.08.2024 
 
