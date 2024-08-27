@@ -3,6 +3,8 @@
 * Use Wiki in `ironcore` project for architecture call minutes
 * Stable `ironcore` component versions (ongoing)
   - How can OCM (Open Component Model) help us build and deliver the `ironcore` components
+* Work on e2e test scenarios have bas been started
+* Are we missing anybody in this call? e.g. somebody from networking team?
 
 ##  13.08.2024 
 
