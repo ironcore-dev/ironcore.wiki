@@ -5,6 +5,15 @@
   - How can OCM (Open Component Model) help us build and deliver the `ironcore` components
 * Work on e2e test scenarios have bas been started
 * Are we missing anybody in this call? e.g. somebody from networking team?
+* Contribution Guide
+  - need further refinement what we want to put into the document
+  - other OSS projects utilize some kind of [DCO](http://developercertificate.org/), do we need this as well? An [example](https://github.com/prometheus-operator/prometheus-operator/blob/main/DCO).
+  - most OSS projects describe their workflow how a feature makes it into the codebase
+    1. create an issue. We require a proper issue template with descriptions what goes into the body, how should it be labelled properly (automation for release notes)
+    2. Further descriptions vary in level of detail. Some describe the process step-by-step, others more globally. What level do we prefer?
+    3. The most elaborate one is the kubernetes contribution guide (https://www.kubernetes.dev/docs/guide/#contributor-guide), especially https://www.kubernetes.dev/docs/guide/first-contribution/ and https://www.kubernetes.dev/docs/guide/contributing/. 
+    4. In the general guide they point forward to the SIGs and more specialized guides. We should as well define smaller topics of interest here which make up the ironcore stack (e.g. API, Brokering, Poollets, Providers - may be broken down to ceph and libvirt, Network, ...)
+
 
 ##  13.08.2024 
 
