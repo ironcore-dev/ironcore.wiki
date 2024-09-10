@@ -8,6 +8,7 @@
 * Are we missing anybody in this call? e.g. somebody from networking team?
 * Present metal automation next month
 * Central place for documentation and other documents
+  - AI: Setup call on documentation setup and next steps
 * Contribution Guide
   - need further refinement what we want to put into the document
   - other OSS projects utilize some kind of [DCO](http://developercertificate.org/), do we need this as well? An [example](https://github.com/prometheus-operator/prometheus-operator/blob/main/DCO).
