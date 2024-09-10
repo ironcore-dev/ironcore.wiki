@@ -1,6 +1,7 @@
 ## 10.09.2024
 
 * Use Wiki in `ironcore` project for architecture call minutes
+  - AI: Andreas will fix the permission issues for the wiki access
 * Stable `ironcore` component versions (ongoing)
   - How can OCM (Open Component Model) help us build and deliver the `ironcore` components
 * Work on e2e test scenarios have bas been started
