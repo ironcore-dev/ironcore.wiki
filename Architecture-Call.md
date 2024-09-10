@@ -6,6 +6,7 @@
   - How can OCM (Open Component Model) help us build and deliver the `ironcore` components
 * Work on e2e test scenarios have bas been started
 * Are we missing anybody in this call? e.g. somebody from networking team?
+* Present metal automation next month
 * Central place for documentation and other documents
 * Contribution Guide
   - need further refinement what we want to put into the document
