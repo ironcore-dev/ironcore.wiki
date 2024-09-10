@@ -10,6 +10,7 @@
 * Central place for documentation and other documents
   - AI: Setup call on documentation setup and next steps
 * Contribution Guide
+  - AI: Andreas contacts OSPO team regarding those topics
   - need further refinement what we want to put into the document
   - other OSS projects utilize some kind of [DCO](http://developercertificate.org/), do we need this as well? An [example](https://github.com/prometheus-operator/prometheus-operator/blob/main/DCO).
   - most OSS projects describe their workflow how a feature makes it into the codebase
