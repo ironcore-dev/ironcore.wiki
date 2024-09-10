@@ -1,4 +1,4 @@
-## 27.08.2024
+## 10.09.2024
 
 * Use Wiki in `ironcore` project for architecture call minutes
 * Stable `ironcore` component versions (ongoing)
